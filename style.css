@@ -1,0 +1,83 @@
+/*
+  CSS selectors exercises.
+  No classes or ids were added to the HTML: every rule reaches its element
+  through the existing markup, using selectors and combinators only.
+  Each rule applies a visible style, so the selection can be checked at a glance.
+*/
+
+/* Exercise 1: the <h1> in the hero section (jumbotron) */
+.jumbotron h1 {
+  color: #6f42c1;
+}
+
+/* Exercise 2: all the children of the navbar */
+.nav > * {
+  padding: 0 4px;
+  border-bottom: 2px solid #17a2b8;
+}
+
+/* Exercise 3: the "Continua a leggere" link of the jumbotron */
+.jumbotron .lead > a {
+  color: #e83e8c;
+}
+
+/*
+  Exercise 4: the first blog post.
+  :first-of-type counts the <div> siblings inside .blog-main,
+  and the first <div> there is the first post.
+*/
+.blog-post:first-of-type {
+  padding-left: 16px;
+  border-left: 4px solid #ffc107;
+}
+
+/* Exercise 5: the <hr> of the first blog post, colored red */
+.blog-post:first-of-type hr {
+  border-top: 2px solid red;
+}
+
+/*
+  Exercise 6: the even links of the navbar (2nd, 4th, 6th...).
+  The navbar items are <span> elements, so the selector counts those.
+*/
+.nav > span:nth-child(even) {
+  background-color: #d1ecf1;
+}
+
+/*
+  Exercise 7: all the <li> of the first ordered list of the sidebar ("Archivio").
+  The "Archivio" box is the second <div> of the <aside>.
+*/
+.blog-sidebar > div:nth-child(2) li {
+  padding-left: 8px;
+  border-left: 3px solid #28a745;
+}
+
+/* Exercise 8: the author of the second blog post */
+.blog-post:nth-of-type(2) .blog-post-meta a {
+  color: #fd7e14;
+  font-weight: bold;
+}
+
+/* Exercise 9: the second <li> of the list in the third blog post */
+.blog-post:nth-of-type(3) ul > li:nth-child(2) {
+  background-color: #fff3cd;
+}
+
+/* Exercise 10: the "Torna su" link at the bottom right, right after the footer */
+.blog-footer + a {
+  color: #dc3545;
+  font-weight: bold;
+}
+
+/* Exercise 11: the "Nuovi" button at the bottom of the posts */
+.blog-pagination > a:last-child {
+  color: #fff;
+  background-color: #6c757d;
+}
+
+/* Exercise 12: the second link of the footer */
+.blog-footer a:nth-of-type(2) {
+  color: #20c997;
+  text-decoration: underline;
+}
